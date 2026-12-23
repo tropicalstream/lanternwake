@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+.lwjgl/
+build/
+out/
+__pycache__/
+local.properties
+.DS_Store
+# RayNeo's SDK is theirs to share: see Build in the README
+app/libs/*.aar
+# Finished app and films live in Releases
+/*.apk
+/*.mp4
